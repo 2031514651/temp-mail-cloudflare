@@ -1,0 +1,10 @@
+name = "temp-mail"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# 先创建 D1：wrangler d1 create temp-mail-db
+# 把输出的 database_id 填到下面
+[[d1_databases]]
+binding = "DB"
+database_name = "temp-mail-db"
+database_id = "把这里换成你的 D1 database_id"
